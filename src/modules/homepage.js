@@ -11,6 +11,9 @@ class Homepage {
         //query to get the parent div
         const content = document.querySelector(`#content`);
 
+        //clear children
+        content.replaceChildren();
+
         //create the section divs
         const imgContainer = document.createElement(`div`);
         const heroContainer = document.createElement(`div`);
