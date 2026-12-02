@@ -1,13 +1,7 @@
 import towerIMG from '../assets/tower.jpg'
 
 class Aboutpage {
-    constructor () {
-        this.pageName = `About`
-    }
-
     render () {
-        console.log(`Attempting to render ${this.pageName}`)
-
         //query to get the parent div
         const content = document.querySelector(`#content`);
 
