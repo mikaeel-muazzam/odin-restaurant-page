@@ -22,6 +22,19 @@ header {
     height: 4rem;
 }
 
+nav {
+    height: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+nav button {
+    font-weight: bold;
+    height: 2rem;
+    width: 3rem;
+}
+
 #content,
 #content > div {
     display: flex;
